@@ -8,3 +8,5 @@ TO DO list:
 
 -add linkedin and github icons to the footer
 
+-remove the dropdown slice, the dropdown component should handle his own state with the useState hook from React, not the Redux-toolkit
+
