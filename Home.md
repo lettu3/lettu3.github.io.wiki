@@ -4,8 +4,7 @@ TO DO list:
 
 -make the individual projects page
 
--fix the header in mobile
+-fix the header in mobile is done, but there are certain breakpoints in between desktop and mobile that doesn't work well
 
 -add linkedin and github icons to the footer
 
--refactor dropdown component, and the langdropdown too, the information about the languages should be responsability of the langdropdown and not of the header, + the dropdown has a lot of coupling with the langdropdown. Currently i'm working on a burger menu and i need the langdropdown to be more flexible
