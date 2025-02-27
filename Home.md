@@ -4,7 +4,4 @@ TO DO list:
 
 -make the individual projects page
 
--add linkedin and github icons to the footer
-
--remove the dropdown slice, the dropdown component should handle his own state with the useState hook from React, not the Redux-toolkit
-
+- RN i need a way to scroll-to-top of the page every time the route is changed, RouterProvider doesn't allow me to do that so i'm currently reading the docs of react-router to figure out how to do it
